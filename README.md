@@ -1,8 +1,8 @@
 ### 장성민 · Seongmin Jang
 
 연세대학교 소프트웨어학부 재학.  
-법령 RAG 평가, 뇌파(EEG) 기반 제어, 의료 데이터(OMOP-CDM · PHR) 분석을 하고 있습니다.  
-기능 설명보다 직접 만든 평가셋과 실험 수치로 남기는 편입니다.
+실제 환경에서 틀리지 않는 AI 시스템을 설계하고 검증합니다.  
+법률 RAG, 뇌파(EEG) 신호 제어, 의료 데이터(OMOP-CDM · PHR)처럼 오답의 비용이 큰 영역을 다룹니다.
 
 - **Portfolio / CV:** https://jsm0976.github.io
 - **Email:** jsm0976@yonsei.ac.kr
