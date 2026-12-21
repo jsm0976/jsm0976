@@ -20,7 +20,7 @@
 
 | Project | Role / Contribution | Stack |
 | --- | --- | --- |
-| **[rubric](https://github.com/jsm0976/rubric)** (`jsm0976/rubric`) | **단독 제작 (`v0.4.0`)** · 무의존성 RAG 평가·진단(`diagnose`)·산술 검산·별칭 정규화(`--aliases`)·선택형 `judge_fn` 훅·HTML/PR 코멘트 diff·CI 회귀 게이트 (`Fact Law` 2,500q 검증, 16 tests + CI) | Python (stdlib), CLI, GitHub Actions |
+| **[rubric](https://github.com/jsm0976/rubric)** ([PyPI: `rubric-rag`](https://pypi.org/project/rubric-rag/)) | **단독 제작 (`v0.4.0`)** · 무의존성 RAG 평가·진단(`diagnose`)·산술 검산·별칭 정규화(`--aliases`)·선택형 `judge_fn` 훅·HTML/PR 코멘트 diff·CI 회귀 게이트 (`Fact Law` 2,500q 검증, 16 tests + CI) | Python (stdlib), CLI, PyPI, GitHub Actions |
 | **[Fact Law](https://github.com/hwcho1120/AI-Q-A)** (`hwcho1120/AI-Q-A`) | 2,500문항 평가셋(`TestSet 1/2/3`) 설계·정답 키 감사, RAG 정확도·안정성 엔진 V2.3→V2.4 (`TS3 Recall 98.57%`, `2,591q 0 FP`, `626q` A/B 테스트) · **14커밋** | Python, FastAPI, Solar Pro4 / Embedding 2, Document Parse, BM25 · RRF |
 | **[MI-Wheelchair-Control](https://github.com/itsjiyunbro/MI-Wheelchair-Control)** (`itsjiyunbro/MI-Wheelchair-Control`) | **PR #2:** `CausalConv1d` + dilated `TCNBlock` 기반 경량 `EEG-TCNet` (5,794 params) 구현·병합 — 16명 held-out 기준 Test Acc `57.85%` (2위, val macro-F1 `0.6698`) | PyTorch, EEG-TCNet, PhysioNet 160Hz, Unity 6.3 LTS |
 
