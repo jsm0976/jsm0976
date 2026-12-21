@@ -28,5 +28,6 @@
 
 #### Notes
 
+- [rubric 제작기 — 대회용 `grade.py`를 범용 RAG 평가 툴킷으로 독립시키기까지](https://jsm0976.github.io/posts/rubric.html)
 - [Fact Law 기술 회고 — “그럴듯한 답”이 아니라 “틀리지 않는 법령 RAG” 만들기](https://jsm0976.github.io/posts/fact-law.html)
 - *(작성 예정)* EEG-TCNet 구현기와 Rest 오명령률 트레이드오프 분석
