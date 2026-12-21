@@ -11,7 +11,7 @@
 
 #### Highlights
 
-- **2026 AI-라운드업 최우수상 (2등 · 한국산업기술진흥원장상)** — 연세대학교 `Fact Law` 팀 (Upstage 연계)
+- **2026 AI-라운드업 최우수상 (2등 · 한국산업기술진흥원장상)** — 연세대학교 `Fact Law` 팀 (Upstage 연계) · [연세소식](https://mirae.yonsei.ac.kr/wj/1362/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGd2olMkYxODAlMkY5NDQ5NjYlMkZhcnRjbFZpZXcuZG8lM0ZwYWdlJTNEMSUyNmZpbmRUeXBlJTNEJTI2ZmluZFdvcmQlM0QlMjZmaW5kQ2xTZXElM0QlMjZmaW5kT3Bud3JkJTNEJTI2cmdzQmduZGVTdHIlM0QlMjZyZ3NFbmRkZVN0ciUzRCUyNnBhc3N3b3JkJTNEJTI2) · [베리타스알파](https://www.veritas-a.com/news/articleView.html?idxno=642326)
 - **2026 AI 부트캠프 이수 · 장학금 수령** — `PHR분석실무` · `AI기반건강보험빅데이터분석` · `CDM활용의학논문작성`
 
 ---
